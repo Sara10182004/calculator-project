@@ -1,2 +1,2 @@
-This is the feature-a version of the project description.
+This is the final merged description after resolving conflict.
 
